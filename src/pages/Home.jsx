@@ -38,7 +38,7 @@ function Home() {
 
   const whatsapp = () => {
     // GANTI NOMOR INI
-    const phone = "082158092744";
+    const phone = "+6282158092744";
 
     const text = encodeURIComponent(
       "Halo Bu Sum, saya ingin bertanya tentang jajanan yang tersedia hari ini.",
