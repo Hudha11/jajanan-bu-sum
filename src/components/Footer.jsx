@@ -7,7 +7,11 @@ function Footer({ onWhatsapp }) {
       <div className="container footer-inner">
         <div>
           <div className="footer-brand">
-            <span className="brand-mark">BS</span>
+            <img
+              src="https://res.cloudinary.com/hudha/image/upload/v1787727700/logo-jajanan-busum.png"
+              alt="Logo Jajanan Bu Sum"
+              className="brand-logo"
+            />
 
             <strong>Jajanan Bu Sum</strong>
           </div>

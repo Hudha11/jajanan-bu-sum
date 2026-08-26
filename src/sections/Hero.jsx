@@ -51,11 +51,11 @@ function Hero({ onNavigate }) {
         <div className="hero-visual">
           <div className="hero-photo">
             <div className="photo-placeholder">
-              <span>🍠</span>
-
-              <p>Foto jajanan Bu Sum</p>
-
-              <small>Ganti area ini dengan foto produk asli</small>
+              <img
+                src="https://res.cloudinary.com/hudha/image/upload/v1787727700/logo-jajanan-busum.png"
+                alt="Jajanan Bu Sum"
+                className="hero-product-image"
+              />
             </div>
           </div>
 
@@ -69,7 +69,7 @@ function Hero({ onNavigate }) {
             </div>
           </div>
 
-          <div className="circle-text">TRADISIONAL • RUMAHAN • SEGAR •</div>
+          <div className="circle-text">TRADISIONAL • RUMAHAN • FRESH •</div>
         </div>
       </div>
     </section>

@@ -7,7 +7,11 @@ function Navbar({ isOpen, onToggle, onNavigate, onWhatsapp }) {
       <div className="container nav-inner">
         {/* Logo */}
         <button className="brand" onClick={() => onNavigate("home")}>
-          <span className="brand-mark">BS</span>
+          <img
+            src="https://res.cloudinary.com/hudha/image/upload/v1787727700/logo-jajanan-busum.png"
+            alt="Logo Jajanan Bu Sum"
+            className="brand-logo"
+          />
 
           <span>
             <strong>Jajanan Bu Sum</strong>

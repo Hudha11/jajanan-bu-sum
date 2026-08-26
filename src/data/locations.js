@@ -1,20 +1,28 @@
 export const locations = [
   {
-    name: "Warung Bu Sum",
-    address: "Jl. Contoh No. 12",
-    hours: "06.00 – 11.00",
-    mapUrl: "https://maps.google.com",
+    name: "Maxi Lux FIM",
+    address: "Jl. Grand City Balikpapan, Batu Ampar, Kec. Balikpapan Utara",
+    hours: "08.00 – 21.00",
+    mapUrl: "https://maps.app.goo.gl/uUHJBMTRdRWhzCJR6",
   },
   {
-    name: "Pasar Pagi",
-    address: "Area Pasar Pagi, Blok A",
-    hours: "06.00 – 10.00",
-    mapUrl: "https://maps.google.com",
+    name: "Maxi Fresh Straat 3",
+    address: "Jl. Indrakila, Gn. Samarinda, Kec. Balikpapan Utara",
+    hours: "08.00 – 21.00",
+    mapUrl: "https://maps.app.goo.gl/VUqUTcCzS7qdYYiG6",
   },
   {
-    name: "Kedai Kopi Sahabat",
-    address: "Jl. Contoh No. 25",
+    name: "All Tiam",
+    address:
+      "Jl. Indrakila Baru No.59, RT.05, Gn. Samarinda, Kec. Balikpapan Utara",
     hours: "08.00 – 17.00",
-    mapUrl: "https://maps.google.com",
+    mapUrl: "https://maps.app.goo.gl/5YmCwf9wQqNjv58KA",
+  },
+  {
+    name: "Nam Min Bakery",
+    address:
+      "Jl. Indrakila Baru No.59, RT.05, Gn. Samarinda, Kec. Balikpapan Utara",
+    hours: "08.00 – 17.00",
+    mapUrl: "https://maps.app.goo.gl/mTMJXQUfWegAkm9N7",
   },
 ];

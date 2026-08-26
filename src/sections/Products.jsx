@@ -25,7 +25,12 @@ function Products({ products, onWhatsapp }) {
           {products.map((product) => (
             <article className="product-card" key={product.name}>
               <div className="product-image">
-                <span>{product.emoji}</span>
+                <img
+                  src={product.image}
+                  alt={product.name}
+                  className="product-photo"
+                  loading="lazy"
+                />
 
                 <small>{product.tag}</small>
               </div>
